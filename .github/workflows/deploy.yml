@@ -26,7 +26,7 @@ jobs: # Llista de tasques a executar
           python-version: 3.x
           cache: 'pip'
       - name: Install dependencies # Acció per instal·lar les dependències
-        run: pip install mkdocs
+        run: pip install -r requirements.txt
       - name: Build # Acció per compilar la documentació
         run: mkdocs build
       - name: Upload static files as artifact # Acció per pujar els fitxers estàtics com a artefacte
